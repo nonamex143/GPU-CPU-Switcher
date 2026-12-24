@@ -67,4 +67,10 @@ MIT License.
 ## Скриншот приложения
 <img width="648" height="826" alt="image" src="https://github.com/user-attachments/assets/6f39b210-8406-4fe0-a77b-a0b290c1cef1" />
 
+## Установка
 
+Установить GPU-CPU Switcher 1.2.0:
+
+```bash
+wget -O /tmp/gpu-cpu-switcher.deb https://github.com/nonamex143/GPU-CPU-Switcher/releases/download/v1.2.0/gpu-cpu-switcher_1.2.0_all.deb && sudo apt install /tmp/gpu-cpu-switcher.deb
+```
